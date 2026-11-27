@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ed">
+  <meta name="description" content="What a service needs to check before it acts on someone else’s behalf.">
+  <link rel="canonical" href="https://prankulsingh.in/writing/identity-isnt-permission/">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/site.css">
+  <title>Identity isn’t permission · Prankul Singh</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/"><span class="monogram" aria-hidden="true">ps</span><span>Prankul Singh</span></a>
+      <nav class="nav-pill" aria-label="Main navigation">
+        <a href="/#work">Work</a>
+        <a href="/#about">About</a>
+        <a href="/writing/">Writing</a>
+      </nav>
+      <a class="button header-contact" href="/#contact">Get in touch</a>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <article class="page prose">
+      <a class="text-link" href="/writing/">All writing</a>
+      <p class="eyebrow">Identity</p>
+      <h1>Identity isn’t permission</h1>
+      <p>Imagine a reporting service asks to export a customer’s records. Authenticating the caller tells you the request came from the reporting service. To decide whether to export anything, you still need to know who asked for the export, what records they can access, and whether the service is allowed to act for them.</p>
+
+      <h2>Make the inputs to the decision explicit</h2>
+      <p>Start with three things: the caller, the action, and the resource. If the caller acts on someone’s behalf, include that person and the authority they delegated. If the operation spans tenants, include the tenant that owns the resource. The same service may be permitted to export one set of records and forbidden to export another.</p>
+
+      <h2>Use tokens as inputs</h2>
+      <p>When the API relies on an access token, validate it using the rules for its format and issuer, including whether it was issued for that API. Then check that the token and the API’s authorization policy cover the requested operation. A scope can express a permitted action while resource ownership still determines which records the action can touch. See <a href="https://www.rfc-editor.org/rfc/rfc9068.html#section-4">RFC 9068’s validation rules</a> for JWT access tokens.</p>
+
+      <h2>Test the decisions that should fail</h2>
+      <p>Try a valid caller with the wrong tenant, a valid token intended for a different API, and a valid user without export permission. Record the decision and a reason that operators can trace. Keep raw tokens and customer records out of logs.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="text-link" href="mailto:prankulsinghps@gmail.com">prankulsinghps@gmail.com</a>
+      <nav aria-label="Contact and site links">
+        <a href="https://github.com/prankulsingh">GitHub</a>
+        <a href="https://www.linkedin.com/in/prankulsingh/">LinkedIn</a>
+        <a href="/privacy/">App privacy</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

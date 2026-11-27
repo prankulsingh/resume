@@ -1,60 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="theme-color" content="#000000">
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json">
-    <link rel="shortcut icon" href="%PUBLIC_URL%/favicon.ico">
-    <link rel="stylesheet" href="%PUBLIC_URL%/css/default.css">
-    <link rel="stylesheet" href="%PUBLIC_URL%/css/layout.css">
-    <link rel="stylesheet" href="%PUBLIC_URL%/css/media-queries.css">
-    <link rel="stylesheet" href="%PUBLIC_URL%/css/magnific-popup.css">
-      <!-- Start Single Page Apps for GitHub Pages -->
-      <script type="text/javascript">
-          // Single Page Apps for GitHub Pages
-          // MIT License
-          // https://github.com/rafgraph/spa-github-pages
-          // This script checks to see if a redirect is present in the query string,
-          // converts it back into the correct url and adds it to the
-          // browser's history using window.history.replaceState(...),
-          // which won't cause the browser to attempt to load the new url.
-          // When the single page app is loaded further down in this file,
-          // the correct url will be waiting in the browser's history for
-          // the single page app to route accordingly.
-          (function(l) {
-              if (l.search[1] === '/' ) {
-                  var decoded = l.search.slice(1).split('&').map(function(s) {
-                      return s.replace(/~and~/g, '&')
-                  }).join('?');
-                  window.history.replaceState(null, null,
-                      l.pathname.slice(0, -1) + decoded + l.hash
-                  );
-              }
-          }(window.location))
-      </script>
-      <!-- End Single Page Apps for GitHub Pages -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ed">
+  <meta name="description" content="Prankul Singh is a principal engineer working on identity, privacy, and platform reliability.">
+  <meta property="og:title" content="Prankul Singh · Principal Engineer">
+  <meta property="og:description" content="Selected work in identity, privacy, and platform engineering.">
+  <meta property="og:image" content="https://prankulsingh.in/assets/prankul.webp">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://prankulsingh.in/">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/site.css">
+  <title>Prankul Singh · Principal Engineer</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-current="page"><span class="monogram" aria-hidden="true">ps</span><span>Prankul Singh</span></a>
+      <nav class="nav-pill" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="/writing/">Writing</a>
+      </nav>
+      <a class="button header-contact" href="#contact">Get in touch</a>
+    </div>
+  </header>
 
-    <title>Prankul Singh</title>
-  </head>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="intro">
+      <div class="hero-copy">
+        <p class="eyebrow">Principal Engineer · Zeta</p>
+        <h1 id="intro">I build systems<br>people can <em>trust.</em></h1>
+        <p class="lede">I’m Prankul, a backend and platform engineer. I work on how software proves who’s calling, protects sensitive data, and stays reliable in production.</p>
+        <div class="actions">
+          <a class="button primary" href="#work">Explore my work</a>
+          <a class="button outline" href="/resume/">View résumé</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <img src="/assets/prankul.webp" alt="Prankul Singh" width="800" height="800" fetchpriority="high">
+        <span class="portrait-accent" aria-hidden="true"></span>
+      </div>
+    </section>
 
-  <body>
-    <noscript>
-      You need to enable JavaScript to run this app.
-    </noscript>
-    <div id="root"></div>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Selected work</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work-card identity">
+          <span class="work-mark identity-mark" aria-hidden="true"></span>
+          <h3>Identity &amp; access</h3>
+          <p>I led architecture and delivery for infrastructure identity. I’ve also worked on how services authenticate to each other and how apps verify devices.</p>
+          <p class="card-detail">Workload identity · OAuth · Device attestation</p>
+        </article>
+        <article class="work-card privacy">
+          <span class="work-mark privacy-mark" aria-hidden="true"></span>
+          <h3>Data privacy</h3>
+          <p>I designed a vault for personally identifiable information, including how teams can use sensitive data through tokenization and controlled access.</p>
+          <p class="card-detail">Tokenization · Encryption · Access controls</p>
+        </article>
+        <article class="work-card reliability">
+          <span class="work-mark reliability-mark" aria-hidden="true"></span>
+          <h3>Platform reliability</h3>
+          <p>I’ve improved Kubernetes operators, investigated incidents, and made releases and errors easier for the teams running the platform to understand.</p>
+          <p class="card-detail">Kubernetes · On-call · Release tooling</p>
+        </article>
+      </div>
+    </section>
 
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">How I work</h2>
+        <p>I like following a problem from the design review to the production logs. I make trade-offs explicit, document decisions, and work with the teams who will use and operate what I build.</p>
+        <p>Lately I’ve been exploring identity and permissions for AI agents, and how to make developer tools easier to use.</p>
+      </div>
+      <div class="career" id="resume">
+        <h3>Experience</h3>
+        <dl>
+          <div><dt>Zeta</dt><dd>Principal Engineer since August 2025</dd></div>
+          <div><dt>Airtel X Labs</dt><dd>Backend engineering · 2018–2021</dd></div>
+          <div><dt>IIIT Delhi</dt><dd>B.Tech. in Computer Science and Engineering</dd></div>
+        </dl>
+        <a class="text-link" href="/resume/">Full résumé</a>
+      </div>
+    </section>
 
+    <section class="section writing-preview" id="writing" aria-labelledby="writing-title">
+      <div class="section-heading">
+        <h2 id="writing-title">Writing</h2>
+        <a class="text-link" href="/writing/">All writing</a>
+      </div>
+      <article class="article-row">
+        <div><p class="eyebrow">Identity</p><h3><a href="/writing/identity-isnt-permission/">Identity isn’t permission</a></h3></div>
+        <p>What a service needs to check before it acts on someone else’s behalf.</p>
+      </article>
+    </section>
+  </main>
 
-   <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-   <script>window.jQuery || document.write('<script src="js/jquery-1.10.2.min.js"><\/script>')</script>
-   <script type="text/javascript" src="js/jquery-migrate-1.2.1.min.js"></script>
-
-   <script src="js/jquery.flexslider.js"></script>
-   <script src="js/waypoints.js"></script>
-   <script src="js/jquery.fittext.js"></script>
-   <script src="js/magnific-popup.js"></script>
-   <script src="js/init.js"></script>
-
-  </body>
+  <footer class="site-footer" id="contact">
+    <div class="shell footer-inner">
+      <div><h2>Get in touch</h2><a class="text-link" href="mailto:prankulsinghps@gmail.com">prankulsinghps@gmail.com</a></div>
+      <nav aria-label="Contact and site links">
+        <a href="https://github.com/prankulsingh">GitHub</a>
+        <a href="https://www.linkedin.com/in/prankulsingh/">LinkedIn</a>
+        <a href="/privacy/">App privacy</a>
+      </nav>
+    </div>
+  </footer>
+</body>
 </html>
