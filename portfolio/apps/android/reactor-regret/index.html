@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171317">
+  <meta name="description" content="ReactOR Regret is an Android reaction game for one to four players on the same device.">
+  <link rel="canonical" href="https://prankulsingh.in/portfolio/apps/android/reactor-regret/">
+  <link rel="icon" href="./icon.webp" type="image/webp">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .game { width: min(58rem, 100%); }
+    .game-intro { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(1.5rem, 5vw, 4rem); }
+    .game-icon { border-radius: 1rem; }
+    .game h1 { color: #ffc75c; }
+    .game p + p { margin-top: .85rem; }
+    .game-screens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
+    .game-screens img { display: block; width: 100%; height: auto; border-radius: .8rem; }
+    .game-screens figcaption { grid-column: 1 / -1; color: var(--muted); font-size: .875rem; }
+    @media (max-width: 42rem) { .game-intro { grid-template-columns: 1fr; } }
+  </style>
+  <title>ReactOR Regret · Android reaction game</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/">Prankul Singh</a>
+      <nav class="site-nav" aria-label="ReactOR Regret navigation">
+        <a href="#features">Features</a>
+        <a href="./privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <article class="page game">
+      <section class="game-intro" aria-labelledby="game-title">
+        <div>
+          <img class="game-icon" src="./icon.webp" alt="" width="64" height="64">
+          <h1 id="game-title">ReactOR Regret</h1>
+          <p class="lede">A free Android reaction game for one to four players on the same device. Read the challenge and tap your area when the rule is satisfied.</p>
+          <p><a class="button" href="#features">Explore the game</a></p>
+        </div>
+        <figure class="game-screens">
+          <img src="./home.webp" width="720" height="1280" alt="ReactOR Regret home screen in the Arcade Burst theme">
+          <img src="./alphabet.webp" width="720" height="1280" alt="Alphabet reaction challenge with player pads around the screen">
+          <figcaption>ReactOR Regret on Android</figcaption>
+        </figure>
+      </section>
+      <section id="features" aria-labelledby="features-title">
+        <h2 id="features-title">Make it your match</h2>
+        <p>Pick Quick Play or build a Custom Game from 31 reaction and observation challenges. Set the difficulty, gather around one screen, and see who spots the answer first.</p>
+        <p>Choose from three arcade themes or use Art Pack Studio to create, import, and share artwork. Matches work offline and require no account.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="text-link" href="mailto:heyprankul@gmail.com">Email ReactOR Regret support</a>
+      <a href="./privacy.html">Privacy policy</a>
+    </div>
+  </footer>
+</body>
+</html>
