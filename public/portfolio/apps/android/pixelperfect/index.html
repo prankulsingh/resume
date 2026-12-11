@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101113">
+  <meta name="description" content="PixelPerfect is an Android photo editor for captions, cutouts, layers, retouching, and creative filters.">
+  <link rel="canonical" href="https://prankulsingh.in/portfolio/apps/android/pixelperfect/">
+  <link rel="icon" href="./icon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <title>PixelPerfect Photo Editor for Android</title>
+  <style>
+    .editor-page { width: min(58rem, 100%); }
+    .editor-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); }
+    .editor-icon { border-radius: 1rem; }
+    .editor-screens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
+    .editor-screens img { width: 100%; height: auto; border-radius: .75rem; }
+    .editor-screens figcaption { grid-column: 1 / -1; color: var(--muted); font-size: .875rem; }
+    .editor-features { margin-top: 2.5rem; }
+    @media (max-width: 42rem) {
+      .editor-intro { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/">Prankul Singh</a>
+      <nav class="site-nav" aria-label="PixelPerfect navigation">
+        <a href="#features">Features</a>
+        <a href="/privacy/pixelperfect/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <article class="page editor-page">
+      <section class="editor-intro" aria-labelledby="editor-title">
+        <div>
+          <img class="editor-icon" src="./icon.png" alt="" width="64" height="64">
+          <h1 id="editor-title">PixelPerfect Photo Editor</h1>
+          <p class="lede">Add a caption, make a cutout, or fine-tune a favorite photo. PixelPerfect brings layers, retouching, and creative filters to Android.</p>
+          <div class="actions">
+            <a class="button primary" href="#features">Explore editing tools</a>
+          </div>
+        </div>
+        <figure class="editor-screens">
+          <img src="./add-text.jpg" width="1080" height="1920" alt="PixelPerfect text tools over a mountain photograph">
+          <img src="./tune-colour.jpg" width="1080" height="1920" alt="PixelPerfect colour adjustment tools over a sample photograph">
+          <figcaption>PixelPerfect on Android with sample photos</figcaption>
+        </figure>
+      </section>
+      <section class="editor-features" id="features" aria-labelledby="features-title">
+        <h2 id="features-title">Editing tools</h2>
+        <div class="work-grid">
+          <div class="work-card">
+            <h3>Build with layers</h3>
+            <p>Add text, speech balloons, shapes, or arrows. Refine subject cutouts by hand and reuse them in another edit.</p>
+          </div>
+          <div class="work-card">
+            <h3>Fine-tune the photo</h3>
+            <p>Crop and straighten, adjust colour with curves, or use brushes to heal, clone, and retouch parts of an image.</p>
+          </div>
+          <div class="work-card">
+            <h3>Save and come back</h3>
+            <p>Revisit an edit in History, save an editable project, or export a JPEG, PNG, or WebP.</p>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="text-link" href="mailto:heyprankul@gmail.com">Email PixelPerfect support</a>
+      <a href="/privacy/pixelperfect/">Privacy policy</a>
+    </div>
+  </footer>
+</body>
+</html>
