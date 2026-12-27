@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 170" preserveAspectRatio="none" shape-rendering="crispEdges">
+  <defs>
+    <path id="plus" d="M-1 -4h2v3h3v2H1v3h-2V1h-3v-2h3z"/>
+    <path id="spark" d="M0-6h1v4h1v1h3v1H2v1H1v4H0V1h-1V0h-3v-1h3v-1h1z"/>
+    <pattern id="tiny" width="152" height="73" patternUnits="userSpaceOnUse">
+      <path fill="#f2c8ff" opacity=".65" d="M7 21h1v1H7zM34 12h1v1h-1zM64 54h1v1h-1zM55 35h1v1h-1zM84 8h1v1h-1zM115 21h1v1h-1zM105 49h1v1h-1zM27 68h1v1h-1zM138 67h1v1h-1zM127 29h1v1h-1z"/>
+      <path fill="#9d76c8" opacity=".75" d="M20 43h1v1h-1zM12 54h1v1h-1zM94 31h1v1h-1zM67 20h1v1h-1zM74 43h1v1h-1zM110 36h1v1h-1zM47 58h1v1h-1zM135 9h1v1h-1zM108 66h1v1h-1zM21 1h1v1h-1zM38 26h1v1h-1z"/>
+    </pattern>
+    <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#fff"/><stop offset="1"/></linearGradient>
+    <mask id="fade"><path fill="url(#dusk)" d="M0 0h480v170H0z"/></mask>
+  </defs>
+  <path fill="url(#tiny)" mask="url(#fade)" d="M0 0h480v170H0z"/>
+  <g fill="#ffde78"><use href="#plus" x="13" y="20"/><use href="#spark" x="284" y="40"/><use href="#spark" x="464" y="78"/><use href="#plus" x="252" y="108"/></g>
+  <g fill="#82eeee"><use href="#spark" x="242" y="28"/><use href="#spark" x="431" y="25"/><use href="#plus" x="9" y="90"/></g>
+  <g fill="#ffa1ed"><use href="#spark" x="94" y="10"/><use href="#plus" x="269" y="73"/><use href="#spark" x="376" y="15"/><use href="#spark" x="235" y="140"/></g>
+  <g fill="#8a68bc"><use href="#plus" transform="translate(145 19) scale(.55)"/><use href="#plus" transform="translate(464 17) scale(.5)"/><use href="#plus" transform="translate(257 51) scale(.65)"/><use href="#plus" transform="translate(346 41) scale(.5)"/><use href="#plus" transform="translate(307 11) scale(.7)"/></g>
+</svg>
