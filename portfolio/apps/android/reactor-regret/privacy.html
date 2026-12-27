@@ -4,36 +4,111 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101113">
-  <meta name="description" content="How ReactOR Regret for Android handles game settings, artwork, backups, and diagnostics.">
+  <meta name="description" content="How ReactOR Regret for Android handles local play, Google Play Games, cloud saves, artwork and data deletion.">
   <link rel="canonical" href="https://prankulsingh.in/portfolio/apps/android/reactor-regret/privacy.html">
   <link rel="icon" href="./icon.webp" type="image/webp">
   <link rel="stylesheet" href="/assets/site.css">
   <title>ReactOR Regret Privacy Policy</title>
+  <style>
+    .prose { overflow-wrap: anywhere; }
+    .prose section p + p, .prose li + li { margin-top: .7rem; }
+    .prose ul, .prose ol { padding-inline-start: 1.4rem; }
+    .prose nav { margin-top: 1.5rem; padding: 1rem; background: var(--surface); }
+    .prose nav ul { columns: 2 14rem; margin-bottom: 0; }
+    .prose nav li { margin: 0 0 .35rem; break-inside: avoid; }
+    .prose footer { margin-top: 2rem; }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <main class="shell" id="main">
     <article class="page prose">
       <a class="text-link" href="./">ReactOR Regret for Android</a>
-      <h1>ReactOR Regret Privacy Policy</h1>
-      <p>Effective December 3, 2026</p>
-      <p>ReactOR Regret is an Android game published by Prankul Singh. It requires no account and contains no ads or in-app purchases. Matches run on the device. The game stores your preferences locally so they can be restored when you play again.</p>
-
-      <h2>Photos and art packs</h2>
-      <p>Art Pack Studio opens Android’s photo picker or your camera when you choose to add a picture. The game processes the pictures you select or take on your device and stores artwork used in drafts and installed packs in the app’s storage. The game does not send these images to the developer.</p>
-      <p>You can import an art pack or export one through Android’s share controls. An export includes the pack artwork and its metadata. The app or recipient you choose can keep a copy and handle it under their own policies.</p>
-
-      <h2>Smart Select and Google services</h2>
-      <p>Smart Select uses Google ML Kit to identify subjects in an image on your device. Google Play services may download the model. Google’s SDK may send device and app information, identifiers, usage metrics, and performance diagnostics to Google over an encrypted connection. Google uses this information to operate and improve the SDK. See <a class="text-link" href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit data disclosure</a>.</p>
-
-      <h2>Backups and diagnostics</h2>
-      <p>Android may back up app preferences if you enable device backup. The app excludes drafts and installed art packs from Android cloud backup. Android 12 and later may copy those packs during a direct transfer to another device. The game stores its own crash records locally for troubleshooting.</p>
-
-      <h2>Retention and deletion</h2>
-      <p>Local settings and art packs stay in app storage until you remove them or clear the game’s storage in Android Settings. Exported copies and Android backups are managed separately by you, the recipient, or your backup provider.</p>
-
-      <h2>Contact</h2>
-      <p>For privacy questions or requests, email Prankul Singh at <a class="text-link" href="mailto:heyprankul@gmail.com">heyprankul@gmail.com</a>.</p>
+      <h1>Privacy policy for ReactOR Regret</h1>
+      <p>Effective 27 December 2026</p>
+      <p><strong>You can play locally without creating a ReactOR account.</strong> If you use Google Play Games, it may connect automatically when you open the game. That lets you earn achievements, compare scores and restore eligible progress. ReactOR Regret has no ads. We do not sell your personal information.</p>
+      <p>This policy explains how the developer of ReactOR Regret for Android (in.prankulsingh.reactor) handles your information. In this policy, “we” means Prankul Singh, the developer listed on <a class="text-link" href="https://play.google.com/store/apps/details?id=in.prankulsingh.reactor">Google Play</a>.</p>
+      <nav aria-label="Policy sections">
+      <strong>On this page</strong>
+      <ul>
+      <li><a class="text-link" href="#device">Playing on your device</a></li>
+      <li><a class="text-link" href="#play-games">Google Play Games</a></li>
+      <li><a class="text-link" href="#rooms">Planned online rooms</a></li>
+      <li><a class="text-link" href="#art">Art packs and images</a></li>
+      <li><a class="text-link" href="#support">Technical information and support</a></li>
+      <li><a class="text-link" href="#retention">Security and retention</a></li>
+      <li><a class="text-link" href="#delete">How to remove your data</a></li>
+      <li><a class="text-link" href="#teens">Young players and parents</a></li>
+      <li><a class="text-link" href="#contact">Your rights and contact</a></li>
+      <li><a class="text-link" href="#changes">Changes to this policy</a></li>
+      </ul>
+      </nav>
+      <section aria-labelledby="device">
+      <h2 id="device">Playing on your device</h2>
+      <p>We save your settings, game history, scores, reaction times and progress on your device so you can continue playing and review results. People who share your device may see these records. Local play works without a Google Play Games profile.</p>
+      <p>If you play as a guest, your game records stay on your device unless you later choose to copy eligible records into a connected profile. You can keep them separate. Copied records and badges can sync. We do not submit guest scores to leaderboards or include shared-device party history in Play Games cloud saves.</p>
+      </section>
+      <section aria-labelledby="play-games">
+      <h2 id="play-games">Google Play Games</h2>
+      <p>When you open or return to ReactOR Regret, Google Play Games can check whether you are signed in. It may connect an existing gaming profile automatically. You can also choose <strong>Connect Play Games</strong> in Profile. You can keep playing locally if you decline or the connection fails.</p>
+      <p>When connected, the game receives your game-specific player ID, gamer name and a reference to your avatar. We use them to display your profile and match progress to the right player. Google handles your sign-in. We do not receive your Google password.</p>
+      <ul>
+        <li><strong>Achievements and rankings.</strong> The game sends achievement progress and eligible ranked scores to Google Play Games. Other players may see your gaming identity, achievements or standings depending on your profile settings and the feature you use. Google may ask permission to compare your ranking with friends.</li>
+        <li><strong>Cloud saves.</strong> The game can send your player ID, recent individual game results, challenge details, reaction times, dates, records, badges and cumulative progress to Google. A random identifier helps combine progress from different installations without counting the same results twice. An update made while offline may sync later.</li>
+        <li><strong>Your controls.</strong> You can review your <a class="text-link" href="https://play.google.com/games/profile">Google Play Games profile</a>, visibility and sign-in settings. If you share a phone, check which profile is connected before playing or copying guest history.</li>
+      </ul>
+      </section>
+      <section aria-labelledby="rooms">
+      <h2 id="rooms">Planned online rooms</h2>
+      <p><strong>Private rooms are not available in this version.</strong> The current game does not use Firebase for multiplayer. This preview describes what would change if you chose to create or join a room.</p>
+      <p>We plan to use Firebase Authentication to assign a guest ID to your installation. It would let you reconnect to your seat and could link your room sessions. It would be separate from Google Play Games. Firebase would also process technical details such as your IP address to connect you and prevent abuse.</p>
+      <p>Firebase Realtime Database would coordinate room codes, seats, connection status, challenges, taps, results and timing. Other players would see player numbers, readiness, results and reaction times. Anyone with the code could try to join, so share it privately. We plan no public matchmaking, chat or screen streaming.</p>
+      <p>Closing a room would not necessarily erase its records. A guest ID could remain after uninstalling. Before enabling rooms, we’ll explain how long we keep the data and how to request deletion. See <a class="text-link" href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
+      </section>
+      <section aria-labelledby="art">
+      <h2 id="art">Art packs and images</h2>
+      <p>Art Pack Studio uses the Android photo picker or camera when you choose a picture. Drafts and installed artwork are stored on your device. Smart select uses Google ML Kit to separate the subject from the background on your device. Google Play services may download or update the required model. The image and the cutout stay on the device during selection. We do not include your art packs or source images in Play Games saves.</p>
+      <p>If you open a file from cloud storage, export to a cloud folder or share a pack through another app, the service or recipient you choose handles that file under its own privacy practices. Only share images you have permission to share.</p>
+      </section>
+      <section aria-labelledby="support">
+      <h2 id="support">Technical information and support</h2>
+      <p>Google Play Games and ML Kit can send Google technical information such as app and device details, software versions, feature usage, performance measurements and error codes. ML Kit metrics can include the size of inputs and outputs. These services use this information to provide features, diagnose problems and improve reliability. Some checks and diagnostics may run even if you play as a guest.</p>
+      <p>Developer mode lets you copy a diagnostic report to your clipboard or share it through an app you choose. A report can include the app version, Android version, game ID, the app's signing certificate fingerprints, service status and recent diagnostic events. Review it before sharing. Copying the report does not send it to us.</p>
+      <p>If you contact us, we use your contact details, message and any attachments you provide to answer your request, investigate problems or address a privacy concern. Never send passwords, sign-in codes or access tokens.</p>
+      </section>
+      <section aria-labelledby="retention">
+      <h2 id="retention">Security and retention</h2>
+      <p>We use Android's app storage protections for private game files. Google Play Games and ML Kit use encrypted connections for data sent to their services. Google may process information outside your country. See <a class="text-link" href="https://policies.google.com/privacy">Google's privacy policy</a>, <a class="text-link" href="https://developer.android.com/games/pgs/data-collection">Play Games data handling</a> and <a class="text-link" href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data handling</a>.</p>
+      <ul>
+        <li><strong>On your device.</strong> Local data can remain until it is replaced, removed, or you clear app storage or uninstall. Android may back up or transfer some settings. Our backup rules exclude the progress database from Android backup and device transfer. Art packs are excluded from Android cloud backup but can transfer directly between devices. Exported files are separate.</li>
+        <li><strong>On Google Play Games.</strong> Synced information can remain after you uninstall. Google manages its retention and deletion processes. Older results can contribute to overall progress even after they leave recent history.</li>
+        <li><strong>Support requests.</strong> We keep correspondence and attachments for as long as needed to resolve the request and follow up. We may keep limited records longer where required by law or necessary to resolve a dispute.</li>
+      </ul>
+      </section>
+      <section aria-labelledby="delete">
+      <h2 id="delete">How to remove your data</h2>
+      <ol>
+        <li><strong>Save anything you want to keep.</strong> Clearing app storage can permanently erase unsynced records and local artwork. Delete exported copies separately wherever you saved or shared them.</li>
+        <li><strong>Remove local copies.</strong> On Android, open Settings → Apps → ReactOR Regret → Storage and cache → Clear storage. Labels may vary. If you want to clear synced progress too, close the game and clear local copies on your other devices before reconnecting. Otherwise a remaining copy or pending update may sync again.</li>
+        <li><strong>Remove Play Games data.</strong> Follow Google's <a class="text-link" href="https://support.google.com/googleplay/answer/9130646">instructions for deleting data for an individual game</a> and select ReactOR Regret. You can keep your Google account. Clearing only the app's local storage leaves cloud data available for restoration.</li>
+        <li><strong>Contact us about information we hold.</strong> Use the contact below for support messages or other information under our control. We may ask for enough information to verify your request.</li>
+      </ol>
+      </section>
+      <section aria-labelledby="teens">
+      <h2 id="teens">Young players and parents</h2>
+      <p>Parents and guardians can review the active Play Games profile and its visibility before a child plays on a shared device. The game does not ask you for a birth date. Your location or Google account settings may affect which features you can use. Where parental permission is required, please involve a parent or guardian before using connected features.</p>
+      <p>If you believe a child has provided information without the required permission, contact us so we can investigate and take appropriate action, including deletion where required.</p>
+      </section>
+      <section aria-labelledby="contact">
+      <h2 id="contact">Your rights and contact</h2>
+      <p>Depending on where you live, you may have rights to access, correct, delete or obtain a copy of your information, restrict or object to processing, withdraw consent where applicable or complain to a data protection authority.</p>
+      <p>For privacy questions, support or requests about your data, email <a class="text-link" href="mailto:heyprankul@gmail.com">heyprankul@gmail.com</a>. For privacy requests, include “ReactOR Regret privacy” in the subject and describe what you need. Parents and guardians can use the same address. You can contact us without installing the game or signing in to Play Games.</p>
+      </section>
+      <section aria-labelledby="changes">
+      <h2 id="changes">Changes to this policy</h2>
+      <p>We will update this page and the date above when our practices change. We will provide additional notice and ask for permission where required.</p>
+      </section>
+      <footer><a class="text-link" href="#main">Back to top ↑</a></footer>
     </article>
   </main>
 </body>
