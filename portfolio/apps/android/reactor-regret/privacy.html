@@ -33,7 +33,7 @@
       <ul>
       <li><a class="text-link" href="#device">Playing on your device</a></li>
       <li><a class="text-link" href="#play-games">Google Play Games</a></li>
-      <li><a class="text-link" href="#rooms">Planned online rooms</a></li>
+      <li><a class="text-link" href="#rooms">Private online rooms</a></li>
       <li><a class="text-link" href="#art">Art packs and images</a></li>
       <li><a class="text-link" href="#support">Technical information and support</a></li>
       <li><a class="text-link" href="#retention">Security and retention</a></li>
@@ -46,7 +46,7 @@
       <section aria-labelledby="device">
       <h2 id="device">Playing on your device</h2>
       <p>We save your settings, game history, scores, reaction times and progress on your device so you can continue playing and review results. People who share your device may see these records. Local play works without a Google Play Games profile.</p>
-      <p>If you play as a guest, your game records stay on your device unless you later choose to copy eligible records into a connected profile. You can keep them separate. Copied records and badges can sync. We do not submit guest scores to leaderboards or include shared-device party history in Play Games cloud saves.</p>
+      <p>If you play locally as a guest, your game records stay on your device unless you later choose to copy eligible records into a connected profile. You can keep them separate. Copied records and badges can sync. We do not submit guest scores to leaderboards or include shared-device party history in Play Games cloud saves.</p>
       </section>
       <section aria-labelledby="play-games">
       <h2 id="play-games">Google Play Games</h2>
@@ -59,11 +59,13 @@
       </ul>
       </section>
       <section aria-labelledby="rooms">
-      <h2 id="rooms">Planned online rooms</h2>
-      <p><strong>Private rooms are not available in this version.</strong> The current game does not use Firebase for multiplayer. This preview describes what would change if you chose to create or join a room.</p>
-      <p>We plan to use Firebase Authentication to assign a guest ID to your installation. It would let you reconnect to your seat and could link your room sessions. It would be separate from Google Play Games. Firebase would also process technical details such as your IP address to connect you and prevent abuse.</p>
-      <p>Firebase Realtime Database would coordinate room codes, seats, connection status, challenges, taps, results and timing. Other players would see player numbers, readiness, results and reaction times. Anyone with the code could try to join, so share it privately. We plan no public matchmaking, chat or screen streaming.</p>
-      <p>Closing a room would not necessarily erase its records. A guest ID could remain after uninstalling. Before enabling rooms, we’ll explain how long we keep the data and how to request deletion. See <a class="text-link" href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
+      <h2 id="rooms">Private online rooms</h2>
+      <p>Private rooms are available in the multiplayer test build. You can play locally without using rooms. Opening the Online menu alone does not start a Firebase connection.</p>
+      <p>When you create, join or rejoin a room, Firebase Authentication gives this installation a guest ID or reuses its existing one. It lets you reconnect and can link your matches. Firebase also processes connection details such as IP address and client software information to provide and protect the service.</p>
+      <p>If you’re connected to Play Games, <strong>Show my Play Games name</strong> is on by default. The game shows you the name before you enter. Turn the switch off to use a player number instead. The choice stays on this device. When sharing is on, Firebase stores your display name with your seat and shows it to room members. The game does not send your Play Games player ID, email or avatar to the room. Turning sharing off for a rematch does not change what other players already saw.</p>
+      <p>Firebase Realtime Database stores the room code, seat ownership, connection identifiers, readiness, challenges, taps, results and reaction times. Other players can see seats, status, results and timings. Anyone with the code can try to join, including when the group reuses it. Share it privately. These matches do not affect Play Games leaderboards, achievements or cloud saves.</p>
+      <p>A lobby accepts players for up to 10 minutes. Access to match details ends 20 minutes after that lobby was created. Play again starts a new match with the same code and a fresh time limit. The game removes expired records on later visits, so deletion can take longer if nobody plays. A guest ID may remain after you leave or uninstall the game.</p>
+      <p>To request deletion of room records or a Firebase guest account, email <a class="text-link" href="mailto:heyprankul@gmail.com">heyprankul@gmail.com</a> with the approximate match time, time zone and seat number if you know them. We may need more information to verify the request. Never send an active room code or sign-in credentials. See <a class="text-link" href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
       </section>
       <section aria-labelledby="art">
       <h2 id="art">Art packs and images</h2>
