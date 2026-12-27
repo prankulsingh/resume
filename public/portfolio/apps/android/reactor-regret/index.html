@@ -3,72 +3,179 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171317">
-  <meta name="description" content="Try reaction challenges on Android. Play solo, share a screen with friends or race the clock in ranked games.">
+  <meta name="theme-color" content="#100b20">
+  <title>ReactOR Regret · 41 reaction games for Android</title>
+  <meta name="description" content="Try the TV reaction test. Play 41 minigames solo, share a phone with up to three friends or race in private online rooms. Free on Android, with no ads.">
   <link rel="canonical" href="https://prankulsingh.in/portfolio/apps/android/reactor-regret/">
   <link rel="icon" href="./icon.webp" type="image/webp">
-  <link rel="stylesheet" href="/assets/site.css">
-  <style>
-    .game { width: min(58rem, 100%); }
-    .game-intro { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(1.5rem, 5vw, 4rem); }
-    .game-icon { border-radius: 1rem; }
-    .game h1 { color: #ffc75c; }
-    .game p + p { margin-top: .85rem; }
-    .game-screens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
-    .game-screens img { display: block; width: 100%; height: auto; border-radius: .8rem; }
-    .game-screens figcaption { grid-column: 1 / -1; color: var(--muted); font-size: .875rem; }
-    @media (max-width: 42rem) { .game-intro { grid-template-columns: 1fr; } }
-  </style>
-  <title>ReactOR Regret · Android reaction game</title>
+  <meta property="og:title" content="ReactOR Regret · Fast hands. Big regrets.">
+  <meta property="og:description" content="41 reaction challenges for Android. Try TV Static right here.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://prankulsingh.in/portfolio/apps/android/reactor-regret/">
+  <meta property="og:image" content="https://prankulsingh.in/portfolio/apps/android/reactor-regret/arcade.png">
+  <meta property="og:image:alt" content="ReactOR Regret in pixel lettering between two glowing arcade controllers">
+  <link rel="preload" href="./press-start-2p.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./arcade.css">
+  <script defer src="./arcade.js"></script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="/">Prankul Singh</a>
-      <nav class="site-nav" aria-label="ReactOR Regret navigation">
-        <a href="#features">Features</a>
-        <a href="./privacy.html">Privacy</a>
+<body id="top">
+  <a class="skip" href="#main">Skip to game</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+    <symbol id="arrow" viewBox="0 0 14 14"><path d="M6 1h2v2h2v2h2v4h-2v2H8v2H6v-3h2V8H1V6h7V4H6z"/></symbol>
+    <symbol id="store" viewBox="0 0 24 26">
+      <path d="M2 1.8v22.4L13.2 13ZM3.1.9l11.2 11.2 3.1-3.2L4.9 1.4Q3.8.8 3.1.9Zm0 24.2L14.3 14l3.1 3.1-12.5 7.5q-1.1.6-1.8.5Zm12.2-12.1 3.4-3.4 3.8 2.2q1.8 1.2 0 2.4l-3.8 2.2Z"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 14 14"><path d="M6 0h2v4h2v2h4v2h-4v2H8v4H6v-4H4V8H0V6h4V4h2z"/></symbol>
+    <symbol id="camera" viewBox="0 0 20 16">
+      <path d="M6 0h8v2h4v2h2v10h-2v2H2v-2H0V4h2V2h4z" fill="currentColor"/>
+      <path fill="#261942" d="M8 4h4v2h2v5h-2v2H8v-2H6V6h2zM2 5h2v2H2z"/>
+      <path d="M9 6h3v4H8V7h1z"/>
+    </symbol>
+    <symbol id="controller" viewBox="0 0 24 16">
+      <path d="M4 0h5v2h6V0h5v2h2v5h2v7h-2v2h-3v-2h-2v-2H7v2H5v2H2v-2H0V7h2V2h2z"/>
+      <path fill="#211337" d="M5 4h2v2h2v2H7v2H5V8H3V6h2zm10 3h2v2h-2zm3-3h2v2h-2z"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="ReactOR Regret home">
+        <img src="./burst.webp" alt="" width="48" height="48">
+        <span>React<b>OR</b> Regret</span>
+      </a>
+      <nav id="nav" aria-label="Game navigation">
+        <a href="#screenshots">Screenshots</a><a href="#modes">Game modes</a><a href="#faq">FAQ</a><a href="./privacy.html">Privacy</a>
       </nav>
+      <button class="sound" aria-label="Sound effects" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 16" aria-hidden="true"><path d="M0 5h4V3h2V1h3v14H6v-2H4v-2H0z"/>
+          <path class="mute" d="M12 5h2v2h2V5h2v2h-2v2h2v2h-2V9h-2v2h-2V9h2V7h-2z"/>
+          <path class="volume" d="M11 5h2v6h-2zM14 2h2v2h2v8h-2v2h-2v-2h2V4h-2z"/>
+        </svg><span>Sound off</span>
+      </button>
+      <button class="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false" hidden>
+        <svg viewBox="0 0 20 16" aria-hidden="true"><path d="M0 0h20v2H0zm0 7h20v2H0zm0 7h20v2H0z"/></svg>
+      </button>
     </div>
   </header>
-  <main class="shell" id="main">
-    <article class="page game">
-      <section class="game-intro" aria-labelledby="game-title">
-        <div>
-          <img class="game-icon" src="./icon.webp" alt="" width="64" height="64">
-          <h1 id="game-title">ReactOR Regret</h1>
-          <p class="lede">Tap when the rule is true. A correct tap earns a point. A wrong tap costs one. Play solo or gather up to four players around one Android phone. Free, with no ads.</p>
-          <p><a class="button" href="#features">Explore the game</a></p>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="sky" aria-hidden="true"><div class="stars"></div><div class="skyline"></div><div class="grid"></div></div>
+      <div class="wrap scene">
+        <div class="hero-copy">
+          <h1 id="title"><img src="./title.svg" width="890" height="340" alt="ReactOR Regret"></h1>
+          <p class="tagline">Fast hands. Big regrets.</p>
+          <p class="pitch">41 reaction games for Android. Play solo, share a phone or race friends in a private room. <strong>Free, no ads.</strong></p>
+          <div class="install">
+            <a class="cta" href="https://play.google.com/store/apps/details?id=in.prankulsingh.reactor" aria-describedby="access">
+              <svg aria-hidden="true"><use href="#store"/></svg>Google Play
+              <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1h11v11h-2V5H9v2H7v2H5v2H3v2H1v-2h2V9h2V7h2V5h2V3H2z"/></svg>
+            </a>
+            <a href="#access-info" id="access">Invited testers only</a>
+          </div>
         </div>
-        <figure class="game-screens">
-          <img src="./home.webp" width="720" height="1280" alt="ReactOR Regret home screen in the Arcade Burst theme">
-          <img src="./alphabet.webp" width="720" height="1280" alt="Alphabet reaction challenge with player pads around the screen">
-          <figcaption>ReactOR Regret on Android</figcaption>
-        </figure>
-      </section>
-      <section id="features" aria-labelledby="features-title">
-        <h2 id="features-title">Pick your challenges</h2>
-        <p>Quick Play shuffles ten challenges into a match. In Custom Game, choose your challenges and set the pace. Practice solo or play offline with friends as a guest.</p>
-        <p>Change the arcade theme or make your own artwork in Art Pack Studio. Use Smart Select to cut out a subject, then export your pack to share it with friends.</p>
-      </section>
-      <section aria-labelledby="ranked">
-        <h2 id="ranked">Race the clock</h2>
-        <p>In <strong>Fastest Finger</strong>, tap as soon as the TV switches on, five times in a row. <strong>Reaction Circuit</strong> puts you through ten different stages. The lowest total time wins. Try the Daily Mission and track your personal bests.</p>
-        <p>Where Google Play Games is available, you can earn achievements, compare scores with friends or global leaders, and restore eligible progress on another device. An existing profile may connect automatically. <a class="text-link" href="./privacy.html#play-games">See what syncs</a>.</p>
-      </section>
-      <section aria-labelledby="rooms">
-        <h2 id="rooms">Private rooms in testing</h2>
-        <p>On the multiplayer test build, invite up to three friends to play on their own phones. Share an eight-character code and race through five unranked rounds. Shuffle all 41 games or pick your favorites. Tap Play again to return to the same lobby with a fresh score.</p>
-        <p>Show your Play Games name or switch it off and use a player number. You can also join as a guest. <a class="text-link" href="./privacy.html#rooms">See what other players can see and how long room data lasts</a>.</p>
-      </section>
-    </article>
+        <div class="console">
+          <div class="machine">
+            <button id="test" aria-label="Play TV Static. Tap when the TV turns on." aria-describedby="directions" data-state="idle" disabled>
+              <img class="cabinet" src="./television.svg" width="588" height="483" alt="">
+              <span class="glass">
+                <canvas width="177" height="123" aria-hidden="true"></canvas>
+                <img class="push" src="./burst.webp" alt="" width="240" height="240">
+                <span class="readout" aria-live="polite"></span>
+                <span class="start">Press start</span>
+              </span>
+              <img class="pointer" src="./cursor.svg" alt="" width="76" height="84">
+            </button>
+            <span class="scores" aria-live="polite" aria-atomic="true"></span>
+          </div>
+          <p id="directions">Start the test, then tap the TV when you see static.</p>
+          <noscript>Turn on JavaScript to play TV Static here.</noscript>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section gallery" id="screenshots" aria-labelledby="gallery-title">
+      <div class="section-head">
+        <h2 id="gallery-title"><svg aria-hidden="true"><use href="#camera"/></svg>Screenshots</h2>
+        <div class="controls" hidden>
+          <button class="step prev" aria-label="Previous screenshots" aria-controls="pictures"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button class="step next" aria-label="Next screenshots" aria-controls="pictures"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+      <ul id="pictures" aria-label="Game screenshots">
+        <li><a href="./screens/home.webp"><img src="./screens/home.webp" alt="Arcade Burst home screen with player count, difficulty, Quick Play and Online" width="720" height="1280"><span>Quick Play</span></a></li>
+        <li><a href="./screens/faces.webp"><img src="./screens/faces.webp" alt="Two players look for a sad face among colorful smileys" width="720" height="1280"><span>Sad Smiley</span></a></li>
+        <li><a href="./screens/lobby.webp"><img src="./screens/lobby.webp" alt="Private room lobby with three example players ready for five rounds" width="720" height="1280"><span>Online lobby</span></a></li>
+        <li><a href="./screens/fruit.webp"><img src="./screens/fruit.webp" alt="A table of fruit with the instruction to tap when a tomato appears" width="720" height="1280"><span>Fruit Search</span></a></li>
+        <li><a href="./screens/ranked.webp"><img src="./screens/ranked.webp" alt="Fastest Finger, Reaction Circuit and Daily Mission in the ranked menu" width="720" height="1280"><span>Ranked game</span></a></li>
+        <li><a href="./screens/static.webp"><img loading="lazy" src="./screens/static.webp" alt="Two players race to tap their pads as the television fills with static" width="720" height="1280"><span>TV Static</span></a></li>
+        <li><a href="./screens/rooms.webp"><img loading="lazy" src="./screens/rooms.webp" alt="Online game selection with options to create a room or join by code" width="720" height="1280"><span>Private rooms</span></a></li>
+        <li><a href="./screens/bagel.webp"><img loading="lazy" src="./screens/bagel.webp" alt="Look for the bagel among cookies, waffles and cinnamon rolls" width="720" height="1280"><span>Bagel Search</span></a></li>
+        <li><a href="./screens/custom.webp"><img loading="lazy" src="./screens/custom.webp" alt="Custom game options for challenges, difficulty and number of correct hits" width="720" height="1280"><span>Custom game</span></a></li>
+        <li><a href="./screens/results.webp"><img loading="lazy" src="./screens/results.webp" alt="Three-player online results with a trophy and a Play again button" width="720" height="1280"><span>Rematch</span></a></li>
+      </ul>
+    </section>
+    <section class="modes" id="modes" aria-labelledby="features">
+      <div class="wrap section">
+        <h2 id="features"><svg aria-hidden="true"><use href="#controller"/></svg>Game modes</h2>
+        <p class="rule">Read the rule. Tap your pad when it’s true. A wrong tap can cost you a point.</p>
+        <div class="choices">
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff9e29" d="M11 2h9l-6 8h6L5 23l4-10H4z"/><path fill="#ffdc50" d="M10 1h9l-6 8h6L5 21l4-9H3z"/><path fill="#fffcbb" d="M11 2h5l-1 2h-5zM9 5h1v2H8z"/></svg>
+            <h3>Quick Play</h3><p>Ten shuffled challenges, one phone. Practice solo, race a bot or gather two to four players around the screen.</p>
+          </article>
+          <article id="rooms">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#139eaa" d="M12 18h6v-3h3v-5h-3V7h-5V4h7v3h3v10h-3v3h-8z"/><path fill="#4eebdb" d="M1 5h3V2h9v3h3v10h-3v3H8v2H5v2H3v-5H1z"/><path fill="#15203f" d="M4 8h2v3H4zm4 0h2v3H8zm4 0h2v3h-2z"/></svg>
+            <h3>Private rooms</h3><p>Invite up to three friends with an eight-character code. Shuffle all 41 games or pick favorites for five unranked rounds. Rematch in the same room.</p>
+          </article>
+          <article id="ranked">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#e88917" d="M0 4h24v6h-2v2h-4v-2h3V6H3v4h4v2H2v-2H0zm9 9h6v5H9zm-3 6h12v4H6z"/><path fill="#ffdd48" d="M5 2h14v10h-2v2h-3v2h-4v-2H7v-2H5zm6 13h2v4h-2zm-4 3h10v3H7z"/><path fill="#fffcd2" d="M7 3h10v2H7zm0 3h2v4H7z"/></svg>
+            <h3>Ranked runs</h3><p>Race through five TV starts in Fastest Finger or ten stages in Reaction Circuit. Lowest total time wins. Track your best and try the Daily Mission.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#e7c9ff" d="M2 4h20v2H2zm0 7h20v2H2zm0 7h20v2H2z"/><path fill="#ff6080" d="M5 2h6v6H5z"/><path fill="#60e6f4" d="M14 9h6v6h-6z"/><path fill="#ffdb50" d="M8 16h6v6H8z"/></svg>
+            <h3>Custom game</h3><p>Choose from 41 minigames, pick one of four difficulty levels and set how many correct hits it takes to move on.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title"><svg aria-hidden="true"><use href="#star"/></svg>FAQ</h2>
+      <div>
+        <details id="access-info">
+          <summary>How do I get the game?</summary>
+          <p>ReactOR Regret is free and ad-free on Android 7 or newer. Google Play access is currently limited to invited testers. Accept your test invitation and open the <a href="https://play.google.com/store/apps/details?id=in.prankulsingh.reactor">Play Store listing</a> with the same Google account. To play in a private room, each friend needs the internal test build on their own phone.</p>
+        </details>
+        <details>
+          <summary>Can I play offline?</summary>
+          <p>Yes. Play solo or share one device with friends, even without a Play Games profile. Private rooms and online leaderboards need an internet connection.</p>
+        </details>
+        <details>
+          <summary>What can other players see?</summary>
+          <p>Room members see your seat, status, results and reaction times. You can join as a guest. If you’re signed in, your Play Games name is visible by default. Turn off “Show my Play Games name” before joining to use a player number instead. <a href="./privacy.html#rooms">Read about room data</a>.</p>
+        </details>
+        <details>
+          <summary>What does Google Play Games add?</summary>
+          <p>An existing profile may connect automatically. Earn achievements, compare ranked scores with friends or global leaders and restore eligible progress on another device. Private matches stay out of these rankings. <a href="./privacy.html#play-games">See what syncs</a>.</p>
+        </details>
+        <details>
+          <summary>Can I change the artwork?</summary>
+          <p>Choose Arcade Burst, Neon Clash, Atomic Pop, Turbo Sunset or Glacier Byte. Make your own local art pack in Art Pack Studio, cut out subjects with Smart Select and share the pack with friends.</p>
+        </details>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer">
-    <div class="shell footer-inner">
-      <a class="text-link" href="mailto:heyprankul@gmail.com">Email ReactOR Regret support</a>
-      <a href="./privacy.html">Privacy policy</a>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="./burst.webp" width="40" height="40" alt=""><span>React<b>OR</b> Regret</span></a>
+      <a href="/">By Prankul Singh</a><a href="mailto:heyprankul@gmail.com">Support</a><a href="./privacy.html">Privacy policy</a>
     </div>
   </footer>
+  <dialog id="viewer" aria-labelledby="caption">
+    <button class="close step" aria-label="Close screenshot" autofocus>×</button>
+    <img alt="" width="720" height="1280">
+    <div class="caption-bar">
+      <button class="step prev" aria-label="Previous screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <span id="caption" aria-live="polite"></span>
+      <button class="step next" aria-label="Next screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
 </body>
 </html>

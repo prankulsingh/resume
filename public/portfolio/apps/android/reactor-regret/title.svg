@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 89 34" shape-rendering="crispEdges">
+  <title>ReactOR Regret</title>
+  <defs>
+    <linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fffef3"/><stop offset=".57" stop-color="#fff4cf"/><stop offset=".57" stop-color="#ffe8ad"/><stop offset="1" stop-color="#ffdb9b"/></linearGradient>
+    <linearGradient id="hot" x2="0" y2="1"><stop stop-color="#ff8292"/><stop offset=".12" stop-color="#ff536f"/><stop offset=".57" stop-color="#ff3c68"/><stop offset=".57" stop-color="#ff2356"/><stop offset="1" stop-color="#fc1e48"/></linearGradient>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff392"/><stop offset=".16" stop-color="#ffdf56"/><stop offset=".57" stop-color="#ffce37"/><stop offset=".57" stop-color="#ffb322"/><stop offset="1" stop-color="#ff9f1b"/></linearGradient>
+    <path id="R" fill-rule="evenodd" d="M0 0H10V1H11V2H12V8H11V9H9V10H10V11H11V13H12V15H8V14H7V12H6V11H5V10H4V15H0ZM4 3V7H8V3Z"/>
+    <g id="react" fill-rule="evenodd">
+      <use href="#R"/>
+      <path transform="translate(14 4)" d="M2 0H9V1H10V2H11V7H4V8H10V10H9V11H2V10H1V9H0V2H1V1H2ZM4 3V5H8V3Z"/>
+      <path transform="translate(27 4)" d="M1 0H9V1H10V2H11V11H2V10H1V9H0V6H1V5H2V4H7V3H1ZM4 6V8H7V6Z"/>
+      <path transform="translate(40 4)" d="M2 0H9V1H10V2H11V4H7V3H4V8H7V7H11V9H10V10H9V11H2V10H1V9H0V2H1V1H2Z"/>
+      <path transform="translate(52 1)" d="M2 0H6V3H9V6H6V11H9V14H4V13H3V12H2V6H0V3H2Z"/>
+    </g>
+    <g id="or">
+      <path transform="translate(63)" fill-rule="evenodd" d="M2 0H10V1H11V2H12V13H11V14H10V15H2V14H1V13H0V2H1V1H2ZM4 3V12H8V3Z"/>
+      <use href="#R" x="77"/>
+    </g>
+    <path id="r" fill-rule="evenodd" d="M0 0H6V1H7V4H6V5H5V6H6V7H7V8H4V7H3V5H2V8H0ZM2 2V4H5V2Z"/>
+    <path id="e" d="M0 0H7V2H2V3H6V5H2V6H7V8H0Z"/>
+    <path id="wings" d="M0 1H14V3H2V2H0ZM4 5H14V7H6V6H4Z"/>
+    <g id="regret">
+      <use href="#wings"/><use href="#r" x="17"/><use href="#e" x="27"/>
+      <path transform="translate(37)" d="M1 0H7V2H2V6H5V5H4V3H7V8H1V7H0V1H1Z"/>
+      <use href="#r" x="47"/><use href="#e" x="57"/>
+      <path transform="translate(67)" d="M0 0H8V2H5V8H3V2H0Z"/>
+      <use href="#wings" transform="translate(92) scale(-1 1)"/>
+    </g>
+  </defs>
+  <g transform="scale(.95 1)">
+    <g fill="#100a22" stroke="#100a22" stroke-width="2.4" paint-order="stroke">
+      <use href="#react" y="2"/><use href="#or" y="2"/>
+    </g>
+    <use href="#react" y="2.3" fill="#852f5b"/>
+    <use href="#react" y="1.2" fill="#df835b"/>
+    <use href="#or" y="2.3" fill="#8a124b"/>
+    <use href="#or" y="1.2" fill="#c90e44"/>
+    <use href="#react" fill="url(#cream)"/><use href="#or" fill="url(#hot)"/>
+    <g transform="translate(0 20) scale(.967 1)">
+      <use href="#regret" y="1.6" stroke="#100a22" stroke-width="2" fill="#100a22"/>
+      <use href="#regret" y="1.7" fill="#a33b55"/>
+      <use href="#regret" y=".85" fill="#ec6224"/>
+      <use href="#regret" fill="url(#gold)"/>
+    </g>
+  </g>
+</svg>
