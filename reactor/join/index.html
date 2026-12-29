@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#100b20">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Join a room · ReactOR Regret</title>
+  <meta name="description" content="You’re invited to a private ReactOR Regret match. Open the game on Android to join your friends.">
+  <meta property="og:title" content="Join my ReactOR Regret room">
+  <meta property="og:description" content="Five rounds. Two to four players. Who taps first?">
+  <meta property="og:image" content="https://prankulsingh.in/portfolio/apps/android/reactor-regret/arcade.png">
+  <link rel="icon" href="/portfolio/apps/android/reactor-regret/icon.webp">
+  <link rel="stylesheet" href="invite.css">
+  <script src="invite.js" defer></script>
+</head>
+<body>
+  <main>
+    <a href="/portfolio/apps/android/reactor-regret/" aria-label="ReactOR Regret homepage">
+      <img src="/portfolio/apps/android/reactor-regret/title.svg" alt="ReactOR Regret" width="340">
+    </a>
+    <section>
+      <header>PRIVATE MATCH</header>
+      <h1 id="heading">Join a room</h1>
+      <div id="invite" hidden>
+        <p class="label">ROOM CODE</p>
+        <strong id="code" dir="ltr"></strong>
+        <a id="open" class="action" hidden>Open ReactOR Regret</a>
+        <button id="copy" class="action" type="button">Copy code</button>
+        <span role="status" id="status"></span>
+      </div>
+      <p id="help">Ask your host for the eight-character room code.</p>
+      <p>On Android, open <b>Online → Join with code</b> and enter the code.</p>
+      <a id="install" href="https://play.google.com/store/apps/details?id=in.prankulsingh.reactor" rel="noreferrer">Get the game on Google Play ↗</a>
+    </section>
+    <footer>2–4 players &nbsp; • &nbsp; 5 rounds</footer>
+  </main>
+</body>
+</html>
